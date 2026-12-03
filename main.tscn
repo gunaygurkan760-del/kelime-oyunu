@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cysk30akjck5f"]
+
+[ext_resource type="Script" uid="uid://cg4wxl8jsf5at" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Control" unique_id=804729432]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+metadata/_edit_use_anchors_ = true
+
+[node name="AnaDuzen" type="VBoxContainer" parent="." unique_id=2135724355]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="UstBar" type="PanelContainer" parent="AnaDuzen" unique_id=1311169076]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+
+[node name="KategoriLabel" type="Label" parent="AnaDuzen/UstBar" unique_id=1067564604]
+layout_mode = 2
+
+[node name="KelimeAlani" type="ScrollContainer" parent="AnaDuzen" unique_id=372292802]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="KelimeListesi" type="VBoxContainer" parent="AnaDuzen/KelimeAlani" unique_id=130586991]
+layout_mode = 2
+
+[node name="IpucuBar" type="PanelContainer" parent="AnaDuzen" unique_id=1957616075]
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+
+[node name="IpucuLabel" type="Label" parent="AnaDuzen/IpucuBar" unique_id=850578395]
+layout_mode = 2
+
+[node name="KlavyeAlani" type="VBoxContainer" parent="AnaDuzen" unique_id=1515066112]
+layout_mode = 2
